@@ -126,9 +126,12 @@ messaoudi-portfolio/
 
 ## GitHub Pages
 
-Lien du site : https://messaoudi-portfolio-o.vercel.app/
-
+Lien du site : https://oussa05.github.io/messaoudi-portfolio/
 
 ## Dépôt GitHub
 
-Lien du dépôt : (https://github.com/oussa05/messaoudi-portfolio)
+Lien du dépôt : https://github.com/oussa05/messaoudi-portfolio
+
+## Vercel Pages
+
+Lien du dépôt : https://messaoudi-portfolio-o.vercel.app/
