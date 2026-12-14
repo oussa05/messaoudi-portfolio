@@ -1,155 +1,274 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <title>Portfolio Oussama Messaoudi</title>
-
-        <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Oussama Messaoudi</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-        <header>
+
+    <header>
+    <div class="marque">
+        <span class="logo-code">&lt;/&gt;</span>
+
+        <div>
             <h1>Oussama Messaoudi</h1>
+            
+       <p data-fr="Portfolio - Programmation informatique"
+        data-en="Portfolio - Computer Programming">
+        Portfolio - Programmation informatique</p>
 
-            <nav>
-                <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#apropos">À propos</a></li>
-                    <li><a href="#competences">Compétences</a></li>
-                    <li><a href="#projets">Projets</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </header>
+        </div>
+    </div>
 
-    <main>
+    <button id="bouton-langue" aria-label="Changer la langue">
+    EN
+    </button>
 
-        <section id="accueil">
+    <button id="bouton-theme" aria-label="Changer le thème">
+    🌙</button>
 
-            <h2>Bienvenue sur mon portfolios</h2>
+    <button id="bouton-menu" aria-label="Ouvrir le menu">
+    ☰</button>
 
-                <p>
-                    Je m'appelle Oussama Messaoudi.
-                    Je suis étudiant en programmation informatique au Collège La Cité.
-                </p>
+    <nav>
+        <ul>
+            <li><a href="#accueil" data-fr="Accueil" data-en="Home" >Accueil</a></li>
 
-                <p>
-                    Ce portfolio présente mes compétences, mes projets
-                    et mon parcours en développement Web.
-                </p>
+            <li><a href="#apropos" data-fr="À propos" data-en="About">À propos</a></li>
 
-        </section>
+            <li><a href="#competences" data-fr="Compétences" data-en="Skills" >Compétences</a></li>
 
-        <section id="apropos">
+            <li><a href="#projets" data-fr="Projets" data-en="Projects" >Projets</a></li>
 
-            <h2>À propos de moi</h2>
+            <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-                <p>
-                    Je m'appelle Oussama Messaoudi et je suis étudiant en programmation
-                    informatique au Collège La Cité.
-                </p>
+<main>
 
-                <p>
-                    Je m'intéresse au développement Web, à la programmation
-                    et aux nouvelles technologies.
-                </p>
+    <section id="accueil">
 
-                <p>
-                    Mon objectif est de développer mes compétences en programmation
-                    et de créer des applications Web utiles et bien structurées.
-                </p>
+        <div class="presentation">
+            <p data-fr="Bienvenue sur mon portfolio" 
+               data-en="Welcome to my portfolio" > 
+               Bienvenue sur mon portfolio </p>  
 
-        </section>
-      
-        <section id="competences">
+            <h2>Oussama <span>Messaoudi</span></h2>
+            <h3 data-fr="Étudiant en programmation informatique" 
+                data-en="Computer Programming Student"> Étudiant en programmation informatique </h3>
+            
+                <p data-fr="Je développe mes compétences en programmation Web, 
+                            en développement d'applications et en bases de données." 
+                   data-en="I am developing my skills in Web programming, 
+                            application development and databases." 
+                >Je développe mes compétences en programmation Web,
+                en développement d'applications et en bases de données. </p>
+            
+            <a href="#projets" data-fr="Voir mes projets" 
+                               data-en="View my projects"
+            >Voir mes projets</a>
 
-            <h2>Mes compétences</h2>
+            <a href="#contact" data-fr="Me contacter"
+                               data-en="Contact me" 
+            >Me contacter </a>
+        </div>
+        <figure>
+            <img src="assets/oussama.png"
+                 alt="Photo de Oussama Messaoudi">
+           
+            <figcaption
+                data-fr="Développeur en formation"
+                data-en="Developer in training"
+            >Développeur en formation</figcaption>
+        </figure>
+    </section>
 
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>C#</li>
-                <li>SQL</li>
-                <li>Kotlin</li>
-            </ul>
+    <section id="apropos">
+    <h2 data-fr="À propos de moi"
+        data-en="About me"
+    >À propos de moi</h2>
+   
+   <p 
+    data-fr="Je suis étudiant en programmation informatique. 
+    Je développe mes connaissances en développement Web, en programmation orientée objet, 
+    en développement mobile et en bases de données."
+    data-en="I am a Computer Programming student. I am developing my knowledge
+     in Web development, object-oriented programming, mobile development and databases."
+    >Je suis étudiant en programmation informatique.
+    Je développe mes connaissances en développement Web,
+    en programmation orientée objet, en développement mobile
+    et en bases de données.</p>
 
-        </section>
+    <p
+    data-fr="J'aime apprendre de nouvelles technologies et réaliser des projets pratiques qui me permettent d'améliorer progressivement mes compétences en programmation."
+    data-en="I enjoy learning new technologies and creating practical projects that allow me to gradually improve my programming skills."
+    >J'aime apprendre de nouvelles technologies et réaliser
+    des projets pratiques qui me permettent d'améliorer
+    progressivement mes compétences en programmation.</p>
+
+</section>
+
+    <section id="competences">
+    <h2 data-fr="Mes compétences"
+        data-en="My skills" 
+    >Mes compétences</h2>
+    
+    <p
+    data-fr="Voici quelques technologies que j'utilise dans mes études et dans mes projets."
+    data-en="Here are some technologies that I use in my studies and projects."
+    >Voici quelques technologies que j'utilise dans mes études
+    et dans mes projets.</p>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>SQL</li>
+        <li>Kotlin</li>
+    </ul>
+</section>
+
+<section id="projets">
+
+    <h2 data-fr="Mes projets"
+        data-en="My projects">Mes projets</h2>
+
+    <p
+    data-fr="Voici quelques projets réalisés pendant ma formation en programmation informatique."
+    data-en="Here are some projects completed during my Computer Programming studies."
+    >Voici quelques projets réalisés pendant ma formation
+    en programmation informatique.</p>
+
+        <div class="filtres-projets">
+            <button data-categorie="tous" data-fr="Tous" data-en="All">
+                Tous
+            </button>
+            <button data-categorie="web" data-fr="Web" data-en="Web">
+                Web
+            </button>
+
+            <button data-categorie="mobile" data-fr="Mobile" data-en="Mobile">
+                Mobile
+            </button>
+
+            <button data-categorie="donnees" data-fr="Données" data-en="Data">
+                Données
+            </button>
+        </div>
         
-        <section id="projets">
+    <div class="liste-projets">
 
-            <h2>Mes projets</h2>
+       <article class="projet" data-categorie="web">
+        
+        <h3 data-fr="Site Web"
+            data-en="Website"
+        >Site Web</h3>
 
-                <p>
-                    Voici quelques projets réalisés pendant ma formation en programmation informatique.
-                </p>
+            <p data-fr="Création d'un site Web avec HTML, CSS et JavaScript."
+               data-en="Creation of a website using HTML, CSS and JavaScript."
+            >Création d'un site Web avec HTML, CSS et JavaScript.</p>
+       
+            <p>Technologies : HTML, CSS, JavaScript</p>
+        </article>
 
-                 <div id="liste-projets">
+        <article class="projet" data-categorie="mobile">
+        
+        <h3 data-fr="Application Android"
+            data-en="Android Application"
+        >Application Android</h3>
 
-                </div>
+        <p
+        data-fr="Développement d'une application mobile avec Android Studio."
+        data-en="Development of a mobile application using Android Studio."
+        >Développement d'une application mobile avec Android Studio.</p>
+            
+        <p>Technologies : Kotlin, XML</p>
+        </article>
 
-        </section>
+        <article class="projet" data-categorie="donnees">
+        
+        <h3 data-fr="Projet de base de données"
+            data-en="Database Project"
+        >Projet de base de données</h3>
 
-        <section id="contact">
+        <p
+            data-fr="Création et manipulation d'une base de données avec SQL."
+            data-en="Creation and manipulation of a database using SQL."
+        >Création et manipulation d'une base de données avec SQL.</p>
 
-            <h2>Contact</h2>
+        <p>Technologie : SQL</p>
 
-            <p>
-                Tu peux me contacter par courriel ou utiliser le formulaire ci-dessous.
-            </p>
+        </article>
+    </div>
+</section>
 
-            <p>
+<section id="contact">
+    
+    <h2 data-fr="Contact"
+        data-en="Contact"
+    >Contact</h2>
+
+        <p
+            data-fr="Vous pouvez me contacter par courriel ou utiliser le formulaire ci-dessous."
+            data-en="You can contact me by email or use the form below."
+        >Vous pouvez me contacter par courriel ou utiliser
+        le formulaire ci-dessous.</p>
+
+       <p>
+            <span
+                data-fr="Courriel :"
+                data-en="Email:"
+            >
                 Courriel :
-                <a href="mailto:toncourriel@example.com">
-                    2753382@collegelacite.ca
-                </a>
-            </p>
+            </span>
 
-            <form id="form-contact">
+            <a href="mailto:2753382@collegelacite.ca">
+                2753382@collegelacite.ca
+            </a>
+        </p>
 
-                <p>
-                    <label for="nom">Nom</label>
-                    <input type="text" id="nom" name="nom" required>
-                </p>
+    <form id="form-contact" novalidate>
 
-                <p>
-                    <label for="courriel">Courriel</label>
-                    <input type="email" id="courriel" name="courriel" required>
-                </p>
+        <div class="champ">
+            <label for="nom" data-fr="Nom" data-en="Name">Nom</label>
+            <input type="text" id="nom" name="nom">
+        </div>
 
-                <p>
-                    <label for="message">Message</label>
-                </p>
+        <div class="champ">
+            <label for="courriel" data-fr="Courriel" data-en="Email">Courriel</label>
+            <input type="email" id="courriel" name="courriel">
+        </div>
 
-                <p>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </p>
+        <div class="champ">
+            <label for="message" data-fr="Message" data-en="Message">Message</label>
+            <textarea id="message" name="message" rows="5" ></textarea>
+        </div>
 
-                <button type="submit">
-                    Envoyer
-                </button>
+        <button type="submit" data-fr="Envoyer" data-en="Send">Envoyer</button>
+        <p id="message-formulaire"></p>
 
-            </form>
+    </form>
+</section>
 
-            <p id="message-formulaire"></p>
+</main>
 
-        </section>
+    <footer>
+        <p
+            data-fr="© 2026 Oussama Messaoudi. Tous droits réservés."
+            data-en="© 2026 Oussama Messaoudi. All rights reserved."
+            >© 2026 Oussama Messaoudi. Tous droits réservés.</p>
+    </footer>
 
-    </main>
-
-         <footer>
-
-            <p>
-                &copy; 2026 Oussama Messaoudi
-            </p>
-
-        </footer>
+    <a  href="#accueil"
+        id="haut-page"
+        aria-label="Retour en haut"
+    >↑</a>
 
     <script src="js/script.js"></script>
-
 </body>
 
 </html>
